@@ -1,6 +1,6 @@
 {% set name = "esbmtk" %}
 {% set python_min = "3.12" %}
-{% set version = "0.14.2.12" %}
+{% set version = "0.14.3.1.post0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 499095e4aefcc204aba700f0a724048f1ef29af3cf883f44cf1795dbf9b2a202
+  sha256: b4f824400903936129dee51294f46627553b1b4d45ec05289156727167b6b2c0
 
 build:
   noarch: python
